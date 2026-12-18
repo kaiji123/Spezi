@@ -89,6 +89,7 @@ You can learn more about modules in the <doc:Module> documentation.
 ### Configuration
 
 - <doc:Initial-Setup>
+- <doc:Integrating-a-Module>
 - ``SpeziAppDelegate``
 - ``Configuration``
 - ``SwiftUICore/View/spezi(_:)-3bn89``
